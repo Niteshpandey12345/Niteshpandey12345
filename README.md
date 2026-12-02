@@ -1,209 +1,144 @@
-<!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070c,50:3e7bfa,100:29e7d9&height=220&section=header&text=Nitesh%20Pandey&fontSize=64&fontColor=f4f6fb&fontAlignY=36&desc=AI%20%E2%80%A2%20Robotics%20%E2%80%A2%20Cybersecurity%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Nitesh Pandey" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:05070c,50:1e3a73,100:3e7bfa&height=160&section=header&text=Nitesh%20Pandey&fontSize=52&fontColor=f4f6fb&fontAlignY=42&desc=AI%20%7C%20Robotics%20%7C%20Cybersecurity%20Engineer&descAlignY=70&descSize=18" alt="Nitesh Pandey" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://niteshpandey.in">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=29E7D9&center=true&vCenter=true&width=720&lines=From+a+blank+CAD+sheet+to+200%2B+filed+patents;I+design%2C+train+and+secure+the+machines+of+tomorrow;M.Tech+(AI+%26+ML)+%40+JUET+%E2%80%A2+SDE-1+Intern+%40+CIRD;Multi-agent+AI+%E2%80%A2+ROS+%E2%80%A2+Intrusion+Detection" alt="Typing intro"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://niteshpandey.in"><img src="https://img.shields.io/badge/Website-niteshpandey.in-3e7bfa?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="https://www.linkedin.com/in/niteshpandey46974/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://scholar.google.com/citations?user=R0I_EYYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Papers-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://www.researchgate.net/profile/Nitesh-Pandey-13"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
-  <a href="mailto:niteshpandey46974@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-29e7d9?style=for-the-badge&logo=gmail&logoColor=05070c" alt="Email"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Niteshpandey12345&label=Profile%20views&color=3e7bfa&style=flat-square" alt="Profile views"/>
+  <a href="https://niteshpandey.in"><img src="https://img.shields.io/badge/Website-niteshpandey.in-3e7bfa?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/niteshpandey46974/"><img src="https://img.shields.io/badge/LinkedIn-niteshpandey46974-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=R0I_EYYAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+  <a href="https://www.researchgate.net/profile/Nitesh-Pandey-13"><img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
+  <a href="mailto:niteshpandey46974@gmail.com"><img src="https://img.shields.io/badge/Email-niteshpandey46974%40gmail.com-1e3a73?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 🛰️ `whoami`
+## About
 
-```yaml
-name:        Nitesh Pandey
-role:        AI & Robotics Engineer  ·  Researcher  ·  Patent Inventor
-now:
-  - SDE-1 Intern @ Control Development Center (CDC), CIRD — industrial automation, robotics & smart monitoring
-  - M.Tech (AI & ML) @ Jaypee University of Engineering and Technology (JUET)
-previously:
-  - Research Intern @ Scientific Analysis Group, DRDO — benchmarked intrusion-detection classifiers
-  - Head of Innovation & Robotics Lead @ Rospinot — led ROS/IoT robot builds, mentored 200+ members
-  - Research Analyst @ AKP Technovision — hardware product development & utility patents
-  - Project Intern @ Jaiprakash Power Ventures — AI-driven predictive maintenance
-research:    [Network Intrusion Detection, Applied ML, Robotics & ROS, Predictive Maintenance, Autonomous Systems]
-open_to:     [Research collaborations, Freelance, Full-time roles]
-```
+I am an AI and Robotics Engineer working at the intersection of machine learning, autonomous systems and cybersecurity. I am currently pursuing an M.Tech in Artificial Intelligence and Machine Learning at Jaypee University of Engineering and Technology (JUET) and working as an SDE-1 Intern at the Control Development Center (CDC), CIRD, where I build intelligent systems for industrial automation, robotics and smart monitoring.
 
-> 🏆 Certified by the **India Book of Records** and the **Asia Book of Records** for the most patents filed by an individual in a single day.
+My work spans multi-agent AI systems, ROS-based robotics, network intrusion detection and predictive maintenance. I have filed more than 200 patents and hold certifications from the India Book of Records and the Asia Book of Records for the most patents filed by an individual in a single day.
+
+**Research interests:** Network Intrusion Detection, Applied Machine Learning, Robotics and ROS, Predictive Maintenance, Autonomous Systems
+
+**Open to:** Research collaborations, freelance engagements and full-time roles
 
 ---
 
-## 🧰 Tech Stack
+## Experience
+
+| Role | Organisation | Period |
+|---|---|---|
+| SDE-1 Intern | Control Development Center (CDC), CIRD | 2025 – Present |
+| Research Intern | Scientific Analysis Group, DRDO | 2024 – 2025 |
+| Head of Innovation and Robotics Lead | Rospinot | 2023 – 2025 |
+| Project Intern | Jaiprakash Power Ventures Ltd. | Jan 2024 – Jun 2024 |
+| Research Analyst | AKP Technovision | 2022 – 2024 |
+
+---
+
+## Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nextjs,tailwind,threejs,ros,linux,git,github,docker,vscode&theme=dark&perline=13" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=python,cpp,ts,react,nextjs,tailwind,threejs,ros,linux,git,github,docker&theme=dark&perline=12" alt="Technical skills"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-05070c?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
-  <img src="https://img.shields.io/badge/scikit--learn-05070c?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
-  <img src="https://img.shields.io/badge/XGBoost-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-05070c?style=flat-square&logo=langchain&logoColor=29e7d9"/>
-  <img src="https://img.shields.io/badge/OR--Tools%20CP--SAT-05070c?style=flat-square&logo=google&logoColor=3e7bfa"/>
-  <img src="https://img.shields.io/badge/MCP-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gazebo-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RViz-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MQTT-05070c?style=flat-square&logo=mqtt&logoColor=660066"/>
-  <img src="https://img.shields.io/badge/OPC%20UA-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SCADA-05070c?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AutoCAD-05070c?style=flat-square&logo=autodesk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Fusion%20360-05070c?style=flat-square&logo=autodesk&logoColor=F28C28"/>
-  <img src="https://img.shields.io/badge/Kaggle-05070c?style=flat-square&logo=kaggle&logoColor=20BEFF"/>
-</p>
-
-| Domain | Focus |
+| Area | Tools and Methods |
 |---|---|
-| 🤖 **AI / ML** | Multi-agent systems, ensemble learning, Random Forest · SVM · XGBoost, CTGAN data synthesis |
-| 🦾 **Robotics** | ROS / ROS 2, URDF modelling, Gazebo simulation, robotic arms, swarm robotics |
-| 🛡️ **Cybersecurity** | Network intrusion detection (NSL-KDD), adversarial robustness of IDS models |
-| 🏭 **Industrial IoT** | SCADA, MQTT, OPC UA, embedded systems & sensor integration |
-| 📐 **Design & IP** | AutoCAD / Fusion 360, patent drafting |
+| Machine Learning | Multi-agent systems (LangGraph, MCP), ensemble learning, Random Forest, SVM, XGBoost, CTGAN, scikit-learn, PyTorch |
+| Optimisation | Google OR-Tools (CP-SAT), constraint programming, genetic algorithms |
+| Robotics | ROS / ROS 2, URDF modelling, Gazebo, RViz, robotic manipulators, swarm robotics |
+| Cybersecurity | Network intrusion detection (NSL-KDD), adversarial robustness of ML models |
+| Industrial IoT | SCADA, MQTT, OPC UA, embedded systems, sensor integration |
+| Design and IP | AutoCAD, Fusion 360, patent drafting |
 
 ---
 
-## 🚀 Featured Projects
+## Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [University Timetable Agent](https://github.com/Niteshpandey12345/university-timetable-agent)
 
-### 🗓️ [University Timetable Agent](https://github.com/Niteshpandey12345/university-timetable-agent)
-Multi-agent AI system that **builds, checks, repairs and explains** a real university timetable — LangGraph agents + Model Context Protocol + OR-Tools CP-SAT.
+A multi-agent AI system that builds, validates, repairs and explains a real university timetable using LangGraph agents, the Model Context Protocol and the OR-Tools CP-SAT solver. It schedules 99.85% of 674 weekly teaching hours with no clashes (compared with 88.13% for the previous VBA macro), completes all 51 evaluated office tasks, and outperforms a tuned genetic algorithm (p = 0.0002).
 
-- **99.85%** of 674 weekly teaching hours scheduled with **zero clashes** (old VBA macro: 88.13%)
-- **51 / 51** office tasks solved by the agents
-- Beats a tuned genetic algorithm (p = 0.0002)
+*Python, LangGraph, MCP, OR-Tools*
 
-`Python` `LangGraph` `MCP` `OR-Tools`
+### [Adversarial Threats and Resilience in IDS](https://github.com/Niteshpandey12345/Adversarial-Threats-and-Resilience-in-IDS)
 
-</td>
-<td width="50%" valign="top">
+An analysis of how intrusion detection models perform under white-box and black-box adversarial attacks on the NSL-KDD dataset, showing how ensemble classifiers such as Extra Trees improve resilience.
 
-### 🛡️ [Adversarial Threats & Resilience in IDS](https://github.com/Niteshpandey12345/Adversarial-Threats-and-Resilience-in-IDS)
-Studies how intrusion-detection models hold up under **white-box and black-box adversarial attacks** on NSL-KDD, and shows how ensembles like Extra Trees improve resilience.
+*Python, scikit-learn, NSL-KDD*
 
-`Python` `scikit-learn` `NSL-KDD` `Jupyter`
+### NSL-KDD Intrusion Detection Benchmark (Kaggle)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A reproducible benchmarking pipeline for intrusion detection classifiers, developed during a research internship at DRDO and published as a public Kaggle notebook.
 
-### 🌐 [3D Portfolio — niteshpandey.in](https://github.com/Niteshpandey12345/nitesh-pandey-portfolio)
-Cinematic, interactive portfolio with a 3D skills galaxy, mouse-scrub hero and light/dark themes.
+*Python, Kaggle*
 
-`Next.js 14` `TypeScript` `React Three Fiber` `Framer Motion` `Tailwind`
+### [Robotic Arm](https://github.com/Niteshpandey12345/Robotic_arm)
 
-</td>
-<td width="50%" valign="top">
+A robotic hand and arm designed in Fusion 360, with finite element analysis and a URDF description for ROS simulation.
 
-### 🦾 [Robotic Arm](https://github.com/Niteshpandey12345/Robotic_arm)
-Robot hand/arm designed in Fusion 360 with FEA analysis and a URDF description for ROS simulation.
+*Fusion 360, URDF, ROS*
 
-`Fusion 360` `URDF` `ROS` `FEA`
+### [Smart Glass Cleaning Robot](https://github.com/Niteshpandey12345/Smart-glass-cleaning-robot)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A 3D-modelled autonomous robot for cleaning glass façades, with a companion [URDF package](https://github.com/Niteshpandey12345/Cleaning-Robot-URDF) for simulation.
 
-### 🧽 [Smart Glass Cleaning Robot](https://github.com/Niteshpandey12345/Smart-glass-cleaning-robot)
-3D-modelled autonomous robot for cleaning glass façades, with a companion [URDF package](https://github.com/Niteshpandey12345/Cleaning-Robot-URDF) for simulation.
+*Fusion 360, ROS, URDF*
 
-`Fusion 360` `ROS` `URDF`
+### [Personal Portfolio](https://github.com/Niteshpandey12345/nitesh-pandey-portfolio)
 
-</td>
-<td width="50%" valign="top">
+An interactive 3D portfolio website, live at [niteshpandey.in](https://niteshpandey.in).
 
-### 📊 Kaggle — NSL-KDD Intrusion Detection
-Reproducible benchmarking pipeline for intrusion-detection classifiers, built during my research internship at DRDO and published as a public Kaggle notebook.
-
-`Python` `Kaggle` `ML Benchmarking`
-
-</td>
-</tr>
-</table>
+*Next.js, TypeScript, React Three Fiber, Tailwind CSS*
 
 ---
 
-## 📚 Selected Publications
+## Selected Publications
 
-<details open>
-<summary><b>SCI-indexed</b></summary>
+**SCI-indexed**
+- *Python-Powered Structural Analysis: Modeling and Solving 2D Truss Systems With the "Anastruct" Module.* Computer Applications in Engineering Education, 2025.
+- *Investigating the Role of Geometry in Solar Water Heating: A Case Study of Cylindrical and Frustum Buckets.* Energy Science & Engineering, 2025.
 
-- **Python-Powered Structural Analysis: Modeling and Solving 2D Truss Systems With the "Anastruct" Module** — *Computer Applications in Engineering Education*, 2025
-- **Investigating the Role of Geometry in Solar Water Heating: A Case Study of Cylindrical and Frustum Buckets** — *Energy Science & Engineering*, 2025
+**Scopus-indexed and conference papers**
+- *AI-Driven Robotic Arms in Industry 4.0.* Book chapter, 2026.
+- *Investigating Barriers to Technology Adoption in Indian Agriculture.* Discover Sustainability, 2026.
+- *Modelling and Optimization of Rankine Cycle Performance Using Classical Machine Learning.* 2026.
+- *Performance Enhancement and Predictive Modelling of Sponge-Augmented Solar Still Using Ensemble Learning.* 2025.
+- *Improving Solar Desalination Efficiency Using Hanging Wick Designs.* IEEE conference, 2025.
+- *Conventional Solar Still Augmented with Saltwater Bottles: An Experimental Study.* 2024.
 
-</details>
-
-<details>
-<summary><b>Scopus-indexed & conferences</b></summary>
-
-- **AI-Driven Robotic Arms in Industry 4.0** — book chapter, 2026
-- **Investigating Barriers to Technology Adoption in Indian Agriculture** — *Discover Sustainability*, 2026
-- **Modelling and Optimization of Rankine Cycle Performance Using Classical Machine Learning** — 2026
-- **Performance Enhancement and Predictive Modelling of Sponge-Augmented Solar Still Using Ensemble Learning** — 2025
-- **Improving Solar Desalination Efficiency Using Hanging Wick Designs** — IEEE conference, 2025
-- **Conventional Solar Still Augmented with Saltwater Bottles: An Experimental Study** — 2024
-
-</details>
-
-➡️ Full list on [Google Scholar](https://scholar.google.com/citations?user=R0I_EYYAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Nitesh-Pandey-13)
+The complete list is available on [Google Scholar](https://scholar.google.com/citations?user=R0I_EYYAAAAJ&hl=en) and [ResearchGate](https://www.researchgate.net/profile/Nitesh-Pandey-13).
 
 ---
 
-## 🏅 Highlights
+## Achievements
 
-| | |
-|---|---|
-| 📜 **200+** | Patents filed |
-| 📝 **20+** | Publications contributed to at Rospinot |
-| 👥 **200+** | Members mentored as Robotics Lead |
-| 🏆 | India Book of Records & Asia Book of Records holder |
-| 🎯 | Top 1,200 research articles nationally (from 1,68,000+ registrations) |
-| 🎤 | Resource person — ROS workshop, Summer Industrial Training 2025 |
-| 💻 | Coordinator — CodeSrijan National Hackathon (AI for Bharat) |
+- Over 200 patents filed; record holder with the India Book of Records and the Asia Book of Records for the most patents filed by an individual in a single day
+- Selected among the top 1,200 research articles nationally from more than 1,68,000 registrations
+- Mentored over 200 members and contributed to more than 100 patent filings and 20 publications as Robotics Lead at Rospinot
+- Resource person for a hands-on ROS workshop at Summer Industrial Training 2025
+- Coordinator of the CodeSrijan National Hackathon (AI for Bharat)
 
 ---
 
-## 📈 GitHub Stats
+## Education
+
+| Degree | Institution | Year |
+|---|---|---|
+| M.Tech, Artificial Intelligence and Machine Learning | Jaypee University of Engineering and Technology | 2025 – Present |
+| B.Tech, Robotics, AI and Machine Learning | Jaypee University of Engineering and Technology | 2025 |
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Niteshpandey12345&show_icons=true&count_private=true&hide_border=true&bg_color=05070c&title_color=3e7bfa&icon_color=29e7d9&text_color=f4f6fb" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niteshpandey12345&layout=compact&hide_border=true&bg_color=05070c&title_color=3e7bfa&text_color=f4f6fb" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Niteshpandey12345&hide_border=true&background=05070C&ring=3E7BFA&fire=29E7D9&currStreakLabel=29E7D9&sideLabels=F4F6FB&dates=98A2B8&currStreakNum=F4F6FB&sideNums=F4F6FB" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Niteshpandey12345&bg_color=05070c&color=f4f6fb&line=3e7bfa&point=29e7d9&area=true&area_color=3e7bfa&hide_border=true" alt="Contribution graph" width="100%"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Niteshpandey12345&show_icons=true&count_private=true&hide_border=true&bg_color=05070c&title_color=3e7bfa&icon_color=3e7bfa&text_color=f4f6fb" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niteshpandey12345&layout=compact&hide_border=true&bg_color=05070c&title_color=3e7bfa&text_color=f4f6fb" alt="Top languages"/>
 </p>
 
 ---
 
-## 🤝 Let's build something
+## Contact
 
-I'm always up for **research collaborations, freelance projects and full-time roles** in AI, robotics and security.
-The fastest way to reach me is [email](mailto:niteshpandey46974@gmail.com) or [LinkedIn](https://www.linkedin.com/in/niteshpandey46974/) — or explore everything at **[niteshpandey.in](https://niteshpandey.in)**.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:29e7d9,50:3e7bfa,100:05070c&height=120&section=footer" width="100%" alt="footer"/>
-</p>
+For research collaborations, project enquiries or opportunities, please reach out by [email](mailto:niteshpandey46974@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/niteshpandey46974/). More information is available at [niteshpandey.in](https://niteshpandey.in).
